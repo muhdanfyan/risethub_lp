@@ -1,0 +1,33 @@
+<svg 
+  viewBox="0 0 100 100" 
+  fill="none" 
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <circle cx="50" cy="50" r="48" stroke="#020617" strokeWidth="4" />
+  <defs>
+    <path id="curve-top" d="M 20 50 A 30 30 0 0 1 80 50" />
+    <path id="curve-bottom" d="M 20 50 A 30 30 0 0 0 80 50" />
+  </defs>
+  <text fill="#020617" font-family="sans-serif" font-size="8" font-weight="bold" letter-spacing="0.2em">
+    <textPath href="#curve-top" startOffset="50%" text-anchor="middle">
+      RESEARCH
+    </textPath>
+  </text>
+  <rect x="5" y="40" width="90" height="20" rx="10" fill="#020617" />
+  <text 
+    x="50" 
+    y="53" 
+    fill="white" 
+    font-size="10" 
+    font-weight="900" 
+    text-anchor="middle" 
+    font-family="sans-serif"
+  >
+    RISETHUB
+  </text>
+  <text fill="#020617" font-family="sans-serif" font-size="5" font-weight="bold" letter-spacing="0.1em">
+    <textPath href="#curve-bottom" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">
+      DEMOCRATIZATION
+    </textPath>
+  </text>
+</svg>
